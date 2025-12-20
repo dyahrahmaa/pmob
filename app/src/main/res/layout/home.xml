@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:orientation="vertical"
+    android:background="#FFFFFF"
+    android:layout_height="match_parent">
+
+    <!-- HEADER -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="70dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:padding="16dp"
+        android:background="#B29ABBEA">
+
+        <ImageView
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:src="@drawable/logo" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Kelasin Aja"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:textColor="#7684C0"
+            android:layout_marginStart="12dp" />
+    </LinearLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:padding="16dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <!-- TITLE -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Mata Pelajaran yang tersedia"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:textColor="#000000"
+                android:gravity="center"
+                android:layout_marginBottom="16dp" />
+
+            <!-- Kategori -->
+            <GridLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:columnCount="2"
+                android:alignmentMode="alignMargins"
+                android:useDefaultMargins="true">
+
+                <TextView
+                    style="@style/CategoryItem"
+                    android:text="Matematika"/>
+
+                <TextView
+                    style="@style/CategoryItem"
+                    android:text="FISIKA"/>
+
+                <TextView
+                    style="@style/CategoryItem"
+                    android:text="BIOLOGI"/>
+
+                <TextView
+                    style="@style/CategoryItem"
+                    android:text="KIMIA"/>
+
+                <TextView
+                    style="@style/CategoryItem"
+                    android:text="INFORMATIKA"/>
+
+                <TextView
+                    style="@style/CategoryItem"
+                    android:text="PPKN"/>
+
+                <TextView
+                    style="@style/CategoryItem"
+                    android:text="Bahasa Inggris"/>
+
+                <TextView
+                    style="@style/CategoryItem"
+                    android:text="Bahasa Indonesia"/>
+
+            </GridLayout>
+
+            <!-- SESI KELAS -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Sesi Kelas"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:gravity="center"
+                android:layout_marginTop="20dp"
+                android:layout_marginBottom="10dp"/>
+
+            <include
+                android:id="@+id/card1"
+                layout="@layout/item_card" />
+
+            <include
+                android:id="@+id/card2"
+                layout="@layout/item_card" />
+
+            <include
+                android:id="@+id/card3"
+                layout="@layout/item_card" />
+
+            <include
+                android:id="@+id/card4"
+                layout="@layout/item_card" />
+
+
+        </LinearLayout>
+    </ScrollView>
+
+    <!-- BOTTOM NAVIGATION -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="70dp"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:weightSum="4"
+        android:background="#C7DBF7">
+
+        <ImageView
+            android:layout_width="0dp"
+            android:layout_height="40dp"
+            android:layout_weight="1"
+            android:src="@drawable/bg_home"/>
+
+        <ImageView
+            android:id="@+id/iconBooking"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:src="@drawable/booking"
+            android:layout_margin="20dp" />
+
+        <ImageView
+            android:layout_width="0dp"
+            android:layout_height="40dp"
+            android:layout_weight="1"
+            android:src="@drawable/report"/>
+
+        <ImageView
+            android:layout_width="0dp"
+            android:layout_height="40dp"
+            android:layout_weight="1"
+            android:src="@drawable/profile"/>
+    </LinearLayout>
+
+</LinearLayout>
